@@ -1,4 +1,4 @@
-# [YOLOv8]  
+# Model introduce 
 is the latest version of YOLO by Ultralytics. As a cutting-edge, state-of-the-art (SOTA) model, YOLOv8 builds on the success of previous versions, introducing new features and improvements for enhanced performance, flexibility, and efficiency. YOLOv8 supports a full range of vision AI tasks, including [detection],  [segmentation], [pose estimation], [tracking, and [classification]. This versatility allows users to leverage YOLOv8's capabilities across diverse applications and domains.
 
 
@@ -7,7 +7,7 @@ is the latest version of YOLO by Ultralytics. As a cutting-edge, state-of-the-ar
 
 url : https://docs.ultralytics.com/#yolo-a-brief-history
 
-# Modify
+# Tunning
 
 we can modify config -> model -> yolov8 -> yolov8.yaml file. Change number of classification 80 to 10.
 and make we use model -n the smallest model in yolov8
@@ -19,10 +19,20 @@ and make we use model -n the smallest model in yolov8
 And we Train model with yolov8n.yaml and data.yaml
 
 
-# Origin Yolo_v8 trained with cocoDataset
+# Yolov8_cocoDataset
 <img width="736" alt="스크린샷 2023-12-13 오후 3 25 01" src="https://github.com/CLO-C/Wiki/assets/105360496/a9140bc1-ac4d-4a03-8012-2b265e2b66e9">
 
-# <yolov8.yaml>
+# Our Dataset
+<img width="995" alt="스크린샷 2023-12-13 오후 3 35 07" src="https://github.com/CLO-C/Wiki/assets/105360496/4dfc80ee-e3ba-4a50-a14e-a999f40f7dda">
+<img width="853" alt="스크린샷 2023-12-13 오후 3 36 30" src="https://github.com/CLO-C/Wiki/assets/105360496/ceff4ef4-1dad-4827-a463-361cb184e444">
+
+
+Dataset for detecting clothes in various portraits.
+
+
+
+# Model structure
+<yolov8.yaml>
 - Ultralytics YOLO 🚀, AGPL-3.0 license
 YOLOv8 object detection model with P3-P5 outputs. For Usage examples see https://docs.ultralytics.com/tasks/detect
 train: /Users/jeongseungmin/Desktop/20231206/Train_Result/train
@@ -75,22 +85,12 @@ head:
   - [[15, 18, 21], 1, Detect, [nc]]   Detect(P3, P4, P5)
 
 
-# <data.yaml>
-
-train: /Users/jeongseungmin/Desktop/20231206/Train_Result/train
-val: /Users/jeongseungmin/Desktop/20231206/Train_Result/test
-
-nc: 10
-names: ['sunglass','hat','jacket','shirt','pants','shorts','skirt','dress','bag','shoe']
-
-
+# Result
 
 We progress in Colab because of GPU and we get 100 Epoch in Colab for 3 hours
 And save model parameter "yolov8n-Epoch100.pt".
 
 So we can get result in seconds
-
-# Result of the prediction 
 
 <img width="410" alt="스크린샷 2023-12-13 오후 3 08 13" src="https://github.com/CLO-C/Wiki/assets/105360496/42d433b5-42ea-4471-84c7-5e00b475f6a0">
 
