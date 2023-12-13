@@ -1,4 +1,4 @@
-# Implementation Tools
+# System Architecture
 <hr>
 
 <img width="1140" alt="image" src="https://github.com/CLO-C/Wiki/assets/127665166/a27822cd-05b6-4c31-b0a7-637ec1125811">
