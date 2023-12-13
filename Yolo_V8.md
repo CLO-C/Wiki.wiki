@@ -14,6 +14,8 @@ and make we use model -n the smallest model in yolov8
 
 And we Train model with yolov8n.yaml and data.yaml
 
+
+# Origin Yolo_v8 trained with cocoDataset
 <img width="736" alt="스크린샷 2023-12-13 오후 3 25 01" src="https://github.com/CLO-C/Wiki/assets/105360496/a9140bc1-ac4d-4a03-8012-2b265e2b66e9">
 
 # <yolov8.yaml>
