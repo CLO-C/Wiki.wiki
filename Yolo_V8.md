@@ -1,4 +1,6 @@
 [YOLOv8]  is the latest version of YOLO by Ultralytics. As a cutting-edge, state-of-the-art (SOTA) model, YOLOv8 builds on the success of previous versions, introducing new features and improvements for enhanced performance, flexibility, and efficiency. YOLOv8 supports a full range of vision AI tasks, including [detection],  [segmentation], [pose estimation], [tracking, and [classification]. This versatility allows users to leverage YOLOv8's capabilities across diverse applications and domains.
+
+
 ![image](https://github.com/CLO-C/Wiki/assets/105360496/489311ed-009e-422e-9457-a22a5d945453)
 
 
@@ -11,15 +13,14 @@ and make we use model -n the smallest model in yolov8
 
 And we Train model with yolov8n.yaml and data.yaml
 
+<img width="736" alt="스크린샷 2023-12-13 오후 3 25 01" src="https://github.com/CLO-C/Wiki/assets/105360496/a9140bc1-ac4d-4a03-8012-2b265e2b66e9">
 
 <yolov8.yaml>
 # Ultralytics YOLO 🚀, AGPL-3.0 license
 # YOLOv8 object detection model with P3-P5 outputs. For Usage examples see https://docs.ultralytics.com/tasks/detect
-
-# Parameters
-
 train: /Users/jeongseungmin/Desktop/20231206/Train_Result/train
 val: /Users/jeongseungmin/Desktop/20231206/Train_Result/test
+
 
 # number of classess
 nc: 10 
