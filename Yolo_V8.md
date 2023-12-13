@@ -1,4 +1,5 @@
-[YOLOv8]  is the latest version of YOLO by Ultralytics. As a cutting-edge, state-of-the-art (SOTA) model, YOLOv8 builds on the success of previous versions, introducing new features and improvements for enhanced performance, flexibility, and efficiency. YOLOv8 supports a full range of vision AI tasks, including [detection],  [segmentation], [pose estimation], [tracking, and [classification]. This versatility allows users to leverage YOLOv8's capabilities across diverse applications and domains.
+# [YOLOv8]  
+is the latest version of YOLO by Ultralytics. As a cutting-edge, state-of-the-art (SOTA) model, YOLOv8 builds on the success of previous versions, introducing new features and improvements for enhanced performance, flexibility, and efficiency. YOLOv8 supports a full range of vision AI tasks, including [detection],  [segmentation], [pose estimation], [tracking, and [classification]. This versatility allows users to leverage YOLOv8's capabilities across diverse applications and domains.
 
 
 ![image](https://github.com/CLO-C/Wiki/assets/105360496/489311ed-009e-422e-9457-a22a5d945453)
@@ -15,14 +16,12 @@ And we Train model with yolov8n.yaml and data.yaml
 
 <img width="736" alt="스크린샷 2023-12-13 오후 3 25 01" src="https://github.com/CLO-C/Wiki/assets/105360496/a9140bc1-ac4d-4a03-8012-2b265e2b66e9">
 
-<yolov8.yaml>
-# Ultralytics YOLO 🚀, AGPL-3.0 license
-# YOLOv8 object detection model with P3-P5 outputs. For Usage examples see https://docs.ultralytics.com/tasks/detect
+# <yolov8.yaml>
+- Ultralytics YOLO 🚀, AGPL-3.0 license
+YOLOv8 object detection model with P3-P5 outputs. For Usage examples see https://docs.ultralytics.com/tasks/detect
 train: /Users/jeongseungmin/Desktop/20231206/Train_Result/train
 val: /Users/jeongseungmin/Desktop/20231206/Train_Result/test
 
-
-# number of classess
 nc: 10 
 names: ['sunglass','hat','jacket','shirt','pants','shorts','skirt','dress','bag','shoe']
 
@@ -35,7 +34,7 @@ scales: # model compound scaling constants, i.e. 'model=yolov8n.yaml' will call 
   l: [1.00, 1.00, 512]   # YOLOv8l summary: 365 layers, 43691520 parameters, 43691504 gradients, 165.7 GFLOPs
   x: [1.00, 1.25, 512]   # YOLOv8x summary: 365 layers, 68229648 parameters, 68229632 gradients, 258.5 GFLOPs
 
-# YOLOv8.0n backbone
+- YOLOv8.0n backbone
 backbone:
   # [from, repeats, module, args]
   - [-1, 1, Conv, [64, 3, 2]]  # 0-P1/2
@@ -49,7 +48,7 @@ backbone:
   - [-1, 3, C2f, [1024, True]]
   - [-1, 1, SPPF, [1024, 5]]  # 9
 
-# YOLOv8.0n head
+- YOLOv8.0n head
 head:
   - [-1, 1, nn.Upsample, [None, 2, 'nearest']]
   - [[-1, 6], 1, Concat, [1]]  # cat backbone P4
@@ -70,15 +69,12 @@ head:
   - [[15, 18, 21], 1, Detect, [nc]]  # Detect(P3, P4, P5)
 
 
-<data.yaml>
+# <data.yaml>
 
 train: /Users/jeongseungmin/Desktop/20231206/Train_Result/train
 val: /Users/jeongseungmin/Desktop/20231206/Train_Result/test
 
-# number of classes
 nc: 10
-
-# class names
 names: ['sunglass','hat','jacket','shirt','pants','shorts','skirt','dress','bag','shoe']
 
 
