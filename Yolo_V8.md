@@ -84,6 +84,7 @@ And save model parameter "yolov8n-Epoch100.pt".
 
 So we can get result in seconds
 
-Result of the prediction 
+# Result of the prediction 
+
 <img width="410" alt="스크린샷 2023-12-13 오후 3 08 13" src="https://github.com/CLO-C/Wiki/assets/105360496/42d433b5-42ea-4471-84c7-5e00b475f6a0">
 
