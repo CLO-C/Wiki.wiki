@@ -7,10 +7,13 @@ is the latest version of YOLO by Ultralytics. As a cutting-edge, state-of-the-ar
 
 url : https://docs.ultralytics.com/#yolo-a-brief-history
 
-
-<img width="311" alt="스크린샷 2023-12-13 오후 2 53 05" src="https://github.com/CLO-C/Wiki/assets/105360496/755af9ee-08d3-4b17-82e5-aac1ea98d4cf">
+#Modify
 we can modify config -> model -> yolov8 -> yolov8.yaml file. Change number of classification 80 to 10.
 and make we use model -n the smallest model in yolov8
+
+
+<img width="311" alt="스크린샷 2023-12-13 오후 2 53 05" src="https://github.com/CLO-C/Wiki/assets/105360496/755af9ee-08d3-4b17-82e5-aac1ea98d4cf">
+
 
 And we Train model with yolov8n.yaml and data.yaml
 
