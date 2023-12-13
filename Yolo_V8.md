@@ -7,7 +7,8 @@ is the latest version of YOLO by Ultralytics. As a cutting-edge, state-of-the-ar
 
 url : https://docs.ultralytics.com/#yolo-a-brief-history
 
-#Modify
+# Modify
+
 we can modify config -> model -> yolov8 -> yolov8.yaml file. Change number of classification 80 to 10.
 and make we use model -n the smallest model in yolov8
 
