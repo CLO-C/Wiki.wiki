@@ -118,18 +118,51 @@ So we can get result in seconds
 <img width="410" alt="스크린샷 2023-12-13 오후 3 08 13" src="https://github.com/CLO-C/Wiki/assets/105360496/42d433b5-42ea-4471-84c7-5e00b475f6a0">
 
 ## App
-Key Features
+### Key Features
 
-Home Screen
+## Home Screen
+
 ![image](https://github.com/CLO-C/Wiki/assets/128570566/4ce3a61b-8d87-4d74-97f5-22a610306ace)
 
+1. top
+
+Output weather data in real time (emulator is positioned as San Francisco)
+Outputs the five-day weather forecast every three hours
+
+
+2. center
+
+Print a cropped recommended picture
+
+
+3. Last
+
+Showing pictures of your outfit that meet the requirements
+
+## Calendar Screen
 
 ![image](https://github.com/CLO-C/Wiki/assets/128570566/c8e5a20f-8e00-4752-8c2a-9e38f4655275)
 
+Print your own clothes to the calendar
+The picture I took is expressed on the calendar (expressed with dots)
+When choosing a date, you can see your own picture
+
+## Add Screen
 
 ![image](https://github.com/CLO-C/Wiki/assets/128570566/e527ea6f-6110-4292-a4cb-e89b5f67f25c)
+![image](https://github.com/CLO-C/Wiki/assets/128570566/0fa23e4e-2ca5-45a4-ad53-859b0c206008)
 
+
+If you post a picture of your outfit and choose a variety of evaluations
+Saved on Firebase
+
+
+
+## Closet Screen
 
 ![image](https://github.com/CLO-C/Wiki/assets/128570566/079b0e7f-5488-46e1-91ee-9bb3b0f753a1)
+
+You can take pictures of your outfit and save it
+Classifying and showing in the closet
 
 
