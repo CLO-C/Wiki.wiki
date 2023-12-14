@@ -14,7 +14,14 @@ Based on the user's location and current temperature, the focus is on recommendi
 
 ![image](https://github.com/CLO-C/Wiki/assets/127665166/69b50d4f-c10b-48a0-af1b-a50ababeec3a)
 
-
+1. In the React Native App, the user uploads the image.
+2. Save photos in Firebase storage, create a collection via link, and return the id to the app.
+3. Change the app to a form that is good to deliver to fastAPI and deliver the value.
+4. Get the ID value with the yolo python code and access the firebase storage to obtain the image
+5. Use the obtained image as an input to make a prediction
+6. Store the prediction result image and the cropped picture in firebase storage and receive the link
+7. Create a collection with the link you received and save it in the firestore.
+8. In React native, app can get an image by accessing the stored firestore.
 
 <details>
 <summary><h1> 🙋🏻 구성원/관심분야 </h1></summary>
