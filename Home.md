@@ -5,11 +5,14 @@
 ![image](https://github.com/CLO-C/Wiki/assets/127665166/92c59234-14c2-477b-b9cb-6e1adf5a55ac)
 
 ## Motivation
+Just as it is often warm despite the recent December weather, it is difficult to choose clothes because it is often different from the previously known weather. In addition, as the season returned, there were many times when I wondered how to dress this time last year. To solve this problem, we came up with CLO-C.
 
+## Object
+Based on the user's location and current temperature, the focus is on recommending clothes suitable for the individual. Using the object recognition function of the YOLOv8 model, it analyzes the clothes currently worn by the user and suggests the optimal clothes accordingly. This will allow users to choose the right clothes for the current climate conditions, regardless of the season.
 
 # System Architecture
-<hr>
-![image](https://github.com/CLO-C/Wiki/assets/127665166/c700c14d-8ef0-4f0e-9950-b5404ed005b8)
+![image](https://github.com/CLO-C/Wiki/assets/127665166/69b50d4f-c10b-48a0-af1b-a50ababeec3a)
+
 
 
 <details>
