@@ -41,6 +41,8 @@ Based on the user's location and current temperature, the focus is on recommendi
 
 
 # Model(Yolo_v8)
+![image](https://github.com/CLO-C/Wiki/assets/127665166/6eceebc9-d287-4203-b49b-00751cbf495b)
+
 is the latest version of YOLO by Ultralytics. As a cutting-edge, state-of-the-art (SOTA) model, YOLOv8 builds on the success of previous versions, introducing new features and improvements for enhanced performance, flexibility, and efficiency. YOLOv8 supports a full range of vision AI tasks, including [detection],  [segmentation], [pose estimation], [tracking, and [classification]. This versatility allows users to leverage YOLOv8's capabilities across diverse applications and domains.
 
 
@@ -137,49 +139,44 @@ So we can get result in seconds
 <img width="410" alt="스크린샷 2023-12-13 오후 3 08 13" src="https://github.com/CLO-C/Wiki/assets/105360496/42d433b5-42ea-4471-84c7-5e00b475f6a0">
 
 # App
+![image](https://github.com/CLO-C/Wiki/assets/127665166/5991819c-69ad-48d2-9fca-b21585c97bb6)
+
 ### Key Features
 
 ## Home Screen
 
-![image](https://github.com/CLO-C/Wiki/assets/128570566/4ce3a61b-8d87-4d74-97f5-22a610306ace)
+![image](https://github.com/CLO-C/Wiki/assets/127665166/b6248d88-da42-4072-a25e-79d907f21ef3)
 
 1. top
-
 Output weather data in real time (emulator is positioned as San Francisco)
 Outputs the five-day weather forecast every three hours
 
-
 2. center
-
 Print a cropped recommended picture
 
-
 3. Last
-
 Showing pictures of your outfit that meet the requirements
 
 ## Calendar Screen
 
-![image](https://github.com/CLO-C/Wiki/assets/128570566/c8e5a20f-8e00-4752-8c2a-9e38f4655275)
+![image](https://github.com/CLO-C/Wiki/assets/127665166/2483b8ea-e11e-463c-a13d-66b9b895100b)
 
 Print your own clothes to the calendar
 The picture I took is expressed on the calendar (expressed with dots)
 When choosing a date, you can see your own picture
 
+
 ## Add Screen
 
-![image](https://github.com/CLO-C/Wiki/assets/128570566/e527ea6f-6110-4292-a4cb-e89b5f67f25c)
-![image](https://github.com/CLO-C/Wiki/assets/128570566/0fa23e4e-2ca5-45a4-ad53-859b0c206008)
-
+![image](https://github.com/CLO-C/Wiki/assets/127665166/05770664-25e1-43bc-8a96-87a02ac7c8d8)
 
 If you post a picture of your outfit and choose a variety of evaluations
 Saved on Firebase
 
 
-
 ## Closet Screen
 
-![image](https://github.com/CLO-C/Wiki/assets/128570566/079b0e7f-5488-46e1-91ee-9bb3b0f753a1)
+![image](https://github.com/CLO-C/Wiki/assets/127665166/f487c50f-585d-483c-85ab-1b5e9dcee2bc)
 
 You can take pictures of your outfit and save it
 Classifying and showing in the closet
