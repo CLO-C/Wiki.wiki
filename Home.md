@@ -1,10 +1,16 @@
 # CLO-C
-![image](https://github.com/CLO-C/Wiki/assets/127665166/e050ce75-f207-4074-8ea4-5cce39dc7f0a)
+### : a compound word of clothes and celsius
+![image](https://github.com/CLO-C/Wiki/assets/127665166/bfb00318-1c1c-43f7-9b58-386b8f88cfb4)
+
+![image](https://github.com/CLO-C/Wiki/assets/127665166/92c59234-14c2-477b-b9cb-6e1adf5a55ac)
+
+## Motivation
 
 
 # System Architecture
 <hr>
-![image](https://github.com/CLO-C/Wiki/assets/127665166/0578197c-811b-4e7a-87f2-443dab9ff061)
+![image](https://github.com/CLO-C/Wiki/assets/127665166/c700c14d-8ef0-4f0e-9950-b5404ed005b8)
+
 
 <details>
 <summary><h1> 🙋🏻 구성원/관심분야 </h1></summary>
