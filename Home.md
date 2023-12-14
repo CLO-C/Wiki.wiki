@@ -1,8 +1,9 @@
+# CLO-C
+
 # System Architecture
 <hr>
 
-<img width="1140" alt="image" src="https://github.com/CLO-C/Wiki/assets/127665166/a27822cd-05b6-4c31-b0a7-637ec1125811">
-
+![image](https://github.com/CLO-C/Wiki/assets/127665166/fe3b9789-58ef-422f-90b9-3bc52839d8c5)
 
 <details>
 <summary><h1> 🙋🏻 구성원/관심분야 </h1></summary>
@@ -117,7 +118,7 @@ So we can get result in seconds
 
 <img width="410" alt="스크린샷 2023-12-13 오후 3 08 13" src="https://github.com/CLO-C/Wiki/assets/105360496/42d433b5-42ea-4471-84c7-5e00b475f6a0">
 
-## App
+# App
 ### Key Features
 
 ## Home Screen
