@@ -1,9 +1,10 @@
 # CLO-C
+![image](https://github.com/CLO-C/Wiki/assets/127665166/e050ce75-f207-4074-8ea4-5cce39dc7f0a)
+
 
 # System Architecture
 <hr>
-
-![image](https://github.com/CLO-C/Wiki/assets/127665166/fe3b9789-58ef-422f-90b9-3bc52839d8c5)
+![image](https://github.com/CLO-C/Wiki/assets/127665166/0578197c-811b-4e7a-87f2-443dab9ff061)
 
 <details>
 <summary><h1> 🙋🏻 구성원/관심분야 </h1></summary>
