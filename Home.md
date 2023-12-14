@@ -121,5 +121,15 @@ So we can get result in seconds
 Key Features
 
 Home Screen
+![image](https://github.com/CLO-C/Wiki/assets/128570566/4ce3a61b-8d87-4d74-97f5-22a610306ace)
+
+
+![image](https://github.com/CLO-C/Wiki/assets/128570566/c8e5a20f-8e00-4752-8c2a-9e38f4655275)
+
+
+![image](https://github.com/CLO-C/Wiki/assets/128570566/e527ea6f-6110-4292-a4cb-e89b5f67f25c)
+
+
+![image](https://github.com/CLO-C/Wiki/assets/128570566/079b0e7f-5488-46e1-91ee-9bb3b0f753a1)
 
 
