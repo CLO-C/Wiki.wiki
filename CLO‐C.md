@@ -1,5 +1,5 @@
 # CLO-C
-### : a compound word of clothes and celsius
+## : a compound word of clothes and celsius
 ![image](https://github.com/CLO-C/Wiki/assets/127665166/bfb00318-1c1c-43f7-9b58-386b8f88cfb4)
 
 ![image](https://github.com/CLO-C/Wiki/assets/127665166/92c59234-14c2-477b-b9cb-6e1adf5a55ac)
@@ -141,7 +141,6 @@ So we can get result in seconds
 # App
 ![image](https://github.com/CLO-C/Wiki/assets/127665166/5991819c-69ad-48d2-9fca-b21585c97bb6)
 
-### Key Features
 
 ## Home Screen
 
@@ -181,4 +180,20 @@ Saved on Firebase
 You can take pictures of your outfit and save it
 Classifying and showing in the closet
 
+# Firebase
+![image](https://github.com/CLO-C/Wiki/assets/127665166/fc2365f8-ff6b-4374-b4b7-c4b6ce1b3a2d)
 
+<br/>
+
+![image](https://github.com/CLO-C/Wiki/assets/127665166/cc5717c6-a0b8-4026-b821-fb6693c5ff63)
+<br/>:Users uploading photos, leaving feedback, and then saved to Firebase with weather and date information
+
+<br/>
+
+![image](https://github.com/CLO-C/Wiki/assets/127665166/730f027b-288f-4d63-8515-823cae930f17)
+<br/>: The ID of the feedback collection above is received and stored, and the result predicted by the model is uploaded to the firebase storage.
+
+<br/>
+
+![image](https://github.com/CLO-C/Wiki/assets/127665166/818dcfef-4426-4c0c-87b4-2af8a50c764f)
+<br/>: The result is saved in a collection called modelResult.
